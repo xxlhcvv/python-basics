@@ -1,0 +1,32 @@
+# Python 安装 / 虚拟环境目录（防止再次误提交本地环境）
+Lib/
+Scripts/
+dist/
+安装目录/
+venv/
+.venv/
+env/
+ENV/
+Include/
+
+# Python 缓存与编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# IDE 配置
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log
+*.tmp
